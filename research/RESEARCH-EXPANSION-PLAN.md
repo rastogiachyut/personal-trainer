@@ -471,3 +471,8 @@ personal-trainer/
 │   ├── flexibility/
 │   └── body-hacking/
 ```
+
+### Maintenance Check (Week of Nov 30, 2026) ✅
+- [x] Weekly cron ran; reviewed Nov 21-27 daily logs (last log Nov 27) — no new health concerns logged; only grep hit was the weekly comm-audit file (all cron-driven activity, zero human interaction noted)
+- [x] Gym log check: last session still Jul 9, 2026 (~20.5 weeks / ~5 months off) — restart plan exists in facts-detraining-retraining.md; regain window est. ~10 weeks after return; re-flagged to Achyut via Telegram
+- [x] No reactive trigger → no sprint executed; next scheduled work: **Dec 2026 quarterly refresh** (next weekly cron cycle) — Europe PMC REST sweep for new 2026 meta-analyses per Sprint 9 method
