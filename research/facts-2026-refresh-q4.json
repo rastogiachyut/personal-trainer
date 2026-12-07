@@ -1,0 +1,116 @@
+{
+  "database": "facts-2026-refresh-q4",
+  "description": "Q4 2026 quarterly refresh: new 2026 meta-analyses — GLP-1 era body composition, TRE timing, cryotherapy, eccentric training",
+  "created": "2026-12-07",
+  "sprint": "Maintenance Sprint 10",
+  "facts": [
+    {
+      "id": "QR4-001",
+      "category": "body-composition",
+      "fact": "With >=10% weight loss, fat-free mass loss is -1.8 kg for diet+exercise vs -4.8 kg for incretin therapies vs -9.1 kg for bariatric surgery; FFM share of weight loss: 14.9% diet+exercise vs 33.3% incretins vs 34.2% surgery",
+      "evidence_rating": "strong",
+      "sources": ["Busk-Cirera et al. 2026, Diabetes Obes Metab, 21 studies, n=1334, PMID 42324178"],
+      "practical_application": "Resistance training during a cut preserves ~4x more muscle than GLP-1-induced weight loss",
+      "relevance_to_achyut": "HIGH — natural recomp via diet+RT beats drug-induced loss for muscle retention at 130 kg"
+    },
+    {
+      "id": "QR4-002",
+      "category": "body-composition",
+      "fact": "Lifestyle + resistance training has the most favorable lean-mass profile of any weight-loss modality: 17.5% of total weight lost as lean mass vs 26.2% lifestyle-only, 25.4% tirzepatide, 26.8% liraglutide, 35.2% semaglutide",
+      "evidence_rating": "strong",
+      "sources": ["Eisa & Barood 2026, Diabetes Obes Metab, 20 RCTs, n=15782, PMID 41877354"],
+      "practical_application": "Lifting while dieting is the best-evidenced muscle-sparing weight-loss method known — better than any incretin drug",
+      "relevance_to_achyut": "HIGH — the core recomp strategy is now backed by the largest 2026 head-to-head meta-analysis"
+    },
+    {
+      "id": "QR4-003",
+      "category": "body-composition",
+      "fact": "GLP-1 RA weight loss is primarily fat mass with 'modest' lean mass reductions, but DEXA-measured proportional lean loss of 25-39% is substantial in absolute kg at 15-20% body weight loss",
+      "evidence_rating": "moderate",
+      "sources": ["Sawicka-Gutaj et al. 2026, Int J Obes, 36 studies, PMID 42034831"],
+      "practical_application": "If using GLP-1s, track body composition (DEXA), not just scale weight",
+      "relevance_to_achyut": "MODERATE — context for the GLP-1 era; drug-assisted loss still costs more muscle than lifting"
+    },
+    {
+      "id": "QR4-004",
+      "category": "advanced-training",
+      "fact": "Eccentric resistance training yields a small strength edge over traditional training (SMD 0.27) in older adults, with no difference in hypertrophy (SMD -0.03), power, or function; ERT advantages grow with intervention duration and session count",
+      "evidence_rating": "moderate",
+      "sources": ["Ageing Research Reviews 2026, multilevel MA, 11 RCTs, PMID 41192799"],
+      "practical_application": "Use 3-5s eccentrics as a long-duration strength tool, not a hypertrophy shortcut",
+      "relevance_to_achyut": "MODERATE — supports existing eccentric/tempo facts; effects compound over months"
+    },
+    {
+      "id": "QR4-005",
+      "category": "recovery",
+      "fact": "Cryotherapy effects are time-dependent: no modality reduces DOMS immediately post-exercise; CWI works at 1h and 24h; local cold therapy is best at 48h; WBC reduces CK most at 48-72h and improves jump performance 1h-72h",
+      "evidence_rating": "strong",
+      "sources": ["Wu et al. 2026, Front Sports Act Living, network MA, 51 RCTs, n=1243, PMID 42088589"],
+      "practical_application": "If using cold for recovery: CWI early (1-24h), local cold late (48h); avoid post-training cold during hypertrophy blocks per existing KB conflict facts",
+      "relevance_to_achyut": "MODERATE — refines cold-exposure timing guidance"
+    },
+    {
+      "id": "QR4-006",
+      "category": "nutrition-timing",
+      "fact": "Early time-restricted eating (last meal before 17:00) consistently ranks best for anthropometric and glycemic outcomes; it significantly beats late TRE for weight loss despite all TRE variants improving weight, BMI, fat mass, SBP, fasting glucose, insulin, and triglycerides",
+      "evidence_rating": "strong",
+      "sources": ["BMJ Medicine 2026, network MA, 41 RCTs, n=2287, PMID 41586347"],
+      "practical_application": "If adopting a feeding window, front-load food intake and close the kitchen by 17:00-19:00",
+      "relevance_to_achyut": "HIGH — concrete rule if a feeding window is ever tried: timing beats window length"
+    },
+    {
+      "id": "QR4-007",
+      "category": "body-composition",
+      "fact": "Exercise cuts the FFM share of diet-induced weight loss nearly 3x: 22.3% of weight lost is FFM on diet-only vs 7.7% on diet plus exercise",
+      "evidence_rating": "strong",
+      "sources": ["Busk-Cirera et al. 2026, sub-analysis, PMID 42324178"],
+      "practical_application": "Even non-lifting activity (walking, zone 2) triples muscle retention while cutting",
+      "relevance_to_achyut": "HIGH — keep steps/activity high even in off-gym weeks during a cut"
+    },
+    {
+      "id": "QR4-008",
+      "category": "recovery",
+      "fact": "Cross-education: resistance training one limb produces measurable strength gains in the untrained contralateral limb via neural mechanisms",
+      "evidence_rating": "moderate",
+      "sources": ["Altheyab et al. 2026, Exp Physiol, SR/MA, PMID 39235953"],
+      "practical_application": "During injury, train the healthy side to slow strength loss on the injured side",
+      "relevance_to_achyut": "MODERATE — pairs with detraining/return-to-training protocol"
+    },
+    {
+      "id": "QR4-009",
+      "category": "injury-prevention",
+      "fact": "Chronic low back pain is associated with measurable paraspinal muscle atrophy and fat infiltration — a bidirectional relationship between back pain and muscle quality",
+      "evidence_rating": "moderate",
+      "sources": ["Kalli et al. 2026, Eur Spine J, SR/MA, PMID 41148279"],
+      "practical_application": "Strengthening (deadlifts, core) is treatment for back pain, not a risk factor",
+      "relevance_to_achyut": "MODERATE — relevant at 130 kg if back issues emerge"
+    },
+    {
+      "id": "QR4-010",
+      "category": "supplements",
+      "fact": "Creatine monohydrate improves lean mass, strength, AND bone density in postmenopausal women — the population with worst anabolic resistance",
+      "evidence_rating": "strong",
+      "sources": ["SR/MA 2026, postmenopausal women, PMID 42141930"],
+      "practical_application": "Creatine recommendation extends to older family members (parents) with bone-density rationale",
+      "relevance_to_achyut": "MODERATE — family-context application; cheapest supplement in the stack"
+    },
+    {
+      "id": "QR4-011",
+      "category": "nutrition-timing",
+      "fact": "TRE eating-window length (<8h, 8h, >8h) matters less than eating timing: early TRE with a longer window often beats late TRE with a shorter window",
+      "evidence_rating": "moderate",
+      "sources": ["BMJ Medicine 2026, network MA sub-analysis, PMID 41586347"],
+      "practical_application": "Don't compress the window aggressively at night; a relaxed early 10h window is metabolically superior",
+      "relevance_to_achyut": "MODERATE — prevents unnecessary restriction if TRE is adopted"
+    },
+    {
+      "id": "QR4-012",
+      "category": "supplements",
+      "fact": "Astaxanthin shows small, inconsistent effects on exercise recovery biomarkers and performance in meta-analysis — not a worthwhile stack addition",
+      "evidence_rating": "weak",
+      "sources": ["SR/MA 2026, astaxanthin, exercise recovery"],
+      "practical_application": "Skip astaxanthin; keep the stack minimal",
+      "relevance_to_achyut": "LOW — avoids supplement-stack bloat"
+    }
+  ]
+}

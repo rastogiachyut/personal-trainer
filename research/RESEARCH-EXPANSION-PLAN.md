@@ -476,3 +476,22 @@ personal-trainer/
 - [x] Weekly cron ran; reviewed Nov 21-27 daily logs (last log Nov 27) — no new health concerns logged; only grep hit was the weekly comm-audit file (all cron-driven activity, zero human interaction noted)
 - [x] Gym log check: last session still Jul 9, 2026 (~20.5 weeks / ~5 months off) — restart plan exists in facts-detraining-retraining.md; regain window est. ~10 weeks after return; re-flagged to Achyut via Telegram
 - [x] No reactive trigger → no sprint executed; next scheduled work: **Dec 2026 quarterly refresh** (next weekly cron cycle) — Europe PMC REST sweep for new 2026 meta-analyses per Sprint 9 method
+
+### Maintenance Sprint 10 (Week of Dec 7, 2026) — Q4 Quarterly Refresh ✅
+- [x] **Trigger:** Scheduled — Dec 2026 quarterly refresh
+- [x] Health-log review Nov 28 – Dec 6: no new health concerns logged (quiet days; grep for health/pain/injury/sleep/gym keywords returned no hits)
+- [x] Gym log check: last session still Jul 9, 2026 (~22 weeks / ~5 months off) — restart plan exists in facts-detraining-retraining.md
+- [x] Europe PMC REST sweep (2 queries, cited-desc sort) → 6 key 2026 meta-analyses pulled with full abstracts
+- [x] Incretin vs diet+exercise FFM MA (Busk-Cirera 2026, n=1334): FFM loss -1.8 kg diet+ex vs -4.8 kg incretins vs -9.1 kg surgery; exercise cuts FFM share 22.3%→7.7%
+- [x] Lean-mass head-to-head MA (Eisa & Barood 2026, 20 RCTs, n=15,782): lifestyle+RT = only 17.5% of weight lost as lean mass — best of ALL modalities incl. tirzepatide/semaglutide
+- [x] GLP-1 body-composition MA (Sawicka-Gutaj 2026): fat-predominant loss, lean 'modest' but 25-39% proportionally
+- [x] Cryotherapy time-course network MA (Wu 2026, 51 RCTs): CWI at 1-24h, local cold at 48h, WBC CK-reduction + jump performance gains 1-72h
+- [x] Early-TRE network MA (BMJ Medicine 2026, 41 RCTs): eating timing beats window length; last meal before 17:00 optimal
+- [x] Eccentric vs traditional RT MA (Ageing Res Rev 2026): small ERT strength edge (SMD 0.27), no hypertrophy difference
+- [x] Compile → `research/facts-2026-refresh-q4.md/json` (12 facts: 🟢6 🟡5 🔴1)
+- [x] Update INDEX.md (698 facts across 18 databases)
+- [x] Commit + push
+
+**Total Sprint 10 output: 12 facts; biggest theme = GLP-1-era body-composition data confirms lifting during a cut is the best muscle-sparing weight-loss method known**
+
+**Next sprint:** Q1 2027 quarterly refresh (~Mar 2027). Reactive triggers: gym return (restart plan ready), injuries, blood test results, plateau breakthroughs. Weekly cycles before then = maintenance checks (health-log review + gym-log check only).

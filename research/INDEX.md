@@ -1,7 +1,7 @@
 # 📚 Research Knowledge Base — Master Index
 
-**Last Updated:** 2026-08-31
-**Total Facts:** 686 across 17 fact databases
+**Last Updated:** 2026-12-07
+**Total Facts:** 698 across 18 fact databases
 **Total Sources:** 100+ evidence-based references (PubMed, Cochrane, Examine.com, ACSM, WHO, and more)
 
 ---
@@ -27,6 +27,7 @@
 | 15 | **Indian High-Protein Diet** | `facts-indian-diet.md` | ~40 | Cost-Per-Gram Analysis, Meal Plans (4 variants), Breakfast Optimization, Protein Sources, Veg vs Non-Veg Strategies, Practical Tips | — |
 | 16 | **Detraining, Muscle Memory & Return-to-Training** | `facts-detraining-retraining.md` | 15 | Detraining Timeline, Muscle Memory, Layoff Mitigation, Return-to-Training Protocol | 🟢9 🟡6 🔴0 |
 | 17 | **2026 Q3 Quarterly Refresh** | `facts-2026-refresh-q3.md` | 12 | Drop-Sets, Failure vs Non-Failure, Advanced Methods Network MA, IF + RT, High-Load BFR, Breakfast Protein, Anabolic Resistance | 🟢7 🟡5 🔴0 |
+| 18 | **2026 Q4 Quarterly Refresh** | `facts-2026-refresh-q4.md` | 12 | GLP-1 vs Lifestyle Body Composition, Lean Mass Preservation, TRE Timing, Cryotherapy Time-Course, Eccentric Training, Creatine (Postmenopausal), Cross-Education | 🟢6 🟡5 🔴1 |
 
 ### Evidence Rating Legend
 - 🟢 **Strong** — Meta-analyses, systematic reviews, large RCTs
