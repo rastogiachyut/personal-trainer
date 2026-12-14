@@ -495,3 +495,8 @@ personal-trainer/
 **Total Sprint 10 output: 12 facts; biggest theme = GLP-1-era body-composition data confirms lifting during a cut is the best muscle-sparing weight-loss method known**
 
 **Next sprint:** Q1 2027 quarterly refresh (~Mar 2027). Reactive triggers: gym return (restart plan ready), injuries, blood test results, plateau breakthroughs. Weekly cycles before then = maintenance checks (health-log review + gym-log check only).
+
+### Maintenance Check (Week of Dec 14, 2026) ✅
+- [x] Weekly cron ran; reviewed Dec 1-8 daily logs (latest Dec 8; Dec 9-13 logs absent — quiet days) — no new health concerns logged (grep for health/pain/injury/sleep/gym keywords returned no hits; only EOD-report notes)
+- [x] Gym log check: last session still Jul 9, 2026 (~23 weeks / ~5.5 months off) — restart plan exists in facts-detraining-retraining.md; regain window est. ~11-12 weeks after return; re-flagged to Achyut via Telegram
+- [x] No reactive trigger → no sprint executed; next scheduled work: Q1 2027 quarterly refresh (~Mar 2027)
